@@ -153,6 +153,9 @@ export default function App() {
               referrerPolicy="no-referrer" 
               alt="Mockup do Produto Principal" 
               className="w-full h-auto drop-shadow-2xl select-none"
+              loading="eager"
+              fetchPriority="high"
+              decoding="async"
             />
           </div>
 
@@ -193,6 +196,8 @@ export default function App() {
               referrerPolicy="no-referrer" 
               alt="Demonstração da Tabela Exclusiva" 
               className="w-full h-auto rounded-3xl drop-shadow-2xl border border-blue-100/80 bg-white p-2 select-none mx-auto"
+              loading="lazy"
+              decoding="async"
             />
           </div>
           
@@ -203,30 +208,30 @@ export default function App() {
               <div className="animate-infinite-scroll py-2">
                 {/* Imagens Originais 1 a 4 */}
                 <div className="w-[90vw] sm:w-[50vw] md:w-[33vw] lg:w-[25vw] flex-shrink-0 px-2 md:px-4">
-                  <img src="https://i.imgur.com/dF5mM5e.png" referrerPolicy="no-referrer" alt="Tabela 1" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" />
+                  <img src="https://i.imgur.com/dF5mM5e.png" referrerPolicy="no-referrer" alt="Tabela 1" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" loading="lazy" decoding="async" />
                 </div>
                 <div className="w-[90vw] sm:w-[50vw] md:w-[33vw] lg:w-[25vw] flex-shrink-0 px-2 md:px-4">
-                  <img src="https://i.imgur.com/lcCcPM4.png" referrerPolicy="no-referrer" alt="Tabela 2" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" />
+                  <img src="https://i.imgur.com/lcCcPM4.png" referrerPolicy="no-referrer" alt="Tabela 2" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" loading="lazy" decoding="async" />
                 </div>
                 <div className="w-[90vw] sm:w-[50vw] md:w-[33vw] lg:w-[25vw] flex-shrink-0 px-2 md:px-4">
-                  <img src="https://i.imgur.com/qjDrTop.png" referrerPolicy="no-referrer" alt="Tabela 3" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" />
+                  <img src="https://i.imgur.com/qjDrTop.png" referrerPolicy="no-referrer" alt="Tabela 3" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" loading="lazy" decoding="async" />
                 </div>
                 <div className="w-[90vw] sm:w-[50vw] md:w-[33vw] lg:w-[25vw] flex-shrink-0 px-2 md:px-4">
-                  <img src="https://i.imgur.com/NQuvUVe.png" referrerPolicy="no-referrer" alt="Tabela 4" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" />
+                  <img src="https://i.imgur.com/NQuvUVe.png" referrerPolicy="no-referrer" alt="Tabela 4" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" loading="lazy" decoding="async" />
                 </div>
 
                 {/* GRUPO Duplicado para loop infinito */}
                 <div className="w-[90vw] sm:w-[50vw] md:w-[33vw] lg:w-[25vw] flex-shrink-0 px-2 md:px-4">
-                  <img src="https://i.imgur.com/dF5mM5e.png" referrerPolicy="no-referrer" alt="Tabela 1" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" />
+                  <img src="https://i.imgur.com/dF5mM5e.png" referrerPolicy="no-referrer" alt="Tabela 1" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" loading="lazy" decoding="async" />
                 </div>
                 <div className="w-[90vw] sm:w-[50vw] md:w-[33vw] lg:w-[25vw] flex-shrink-0 px-2 md:px-4">
-                  <img src="https://i.imgur.com/lcCcPM4.png" referrerPolicy="no-referrer" alt="Tabela 2" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" />
+                  <img src="https://i.imgur.com/lcCcPM4.png" referrerPolicy="no-referrer" alt="Tabela 2" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" loading="lazy" decoding="async" />
                 </div>
                 <div className="w-[90vw] sm:w-[50vw] md:w-[33vw] lg:w-[25vw] flex-shrink-0 px-2 md:px-4">
-                  <img src="https://i.imgur.com/qjDrTop.png" referrerPolicy="no-referrer" alt="Tabela 3" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" />
+                  <img src="https://i.imgur.com/qjDrTop.png" referrerPolicy="no-referrer" alt="Tabela 3" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" loading="lazy" decoding="async" />
                 </div>
                 <div className="w-[90vw] sm:w-[50vw] md:w-[33vw] lg:w-[25vw] flex-shrink-0 px-2 md:px-4">
-                  <img src="https://i.imgur.com/NQuvUVe.png" referrerPolicy="no-referrer" alt="Tabela 4" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" />
+                  <img src="https://i.imgur.com/NQuvUVe.png" referrerPolicy="no-referrer" alt="Tabela 4" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" loading="lazy" decoding="async" />
                 </div>
               </div>
             </div>
@@ -235,30 +240,30 @@ export default function App() {
             <div className="flex overflow-hidden w-full pointer-events-none select-none">
               <div className="animate-infinite-scroll py-2" style={{ animationDirection: "reverse" }}>
                 <div className="w-[90vw] sm:w-[50vw] md:w-[33vw] lg:w-[25vw] flex-shrink-0 px-2 md:px-4">
-                  <img src="https://i.imgur.com/qj0Rzi7.png" referrerPolicy="no-referrer" alt="Tabela 5" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" />
+                  <img src="https://i.imgur.com/qj0Rzi7.png" referrerPolicy="no-referrer" alt="Tabela 5" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" loading="lazy" decoding="async" />
                 </div>
                 <div className="w-[90vw] sm:w-[50vw] md:w-[33vw] lg:w-[25vw] flex-shrink-0 px-2 md:px-4">
-                  <img src="https://i.imgur.com/gkYnYP8.png" referrerPolicy="no-referrer" alt="Tabela 6" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" />
+                  <img src="https://i.imgur.com/gkYnYP8.png" referrerPolicy="no-referrer" alt="Tabela 6" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" loading="lazy" decoding="async" />
                 </div>
                 <div className="w-[90vw] sm:w-[50vw] md:w-[33vw] lg:w-[25vw] flex-shrink-0 px-2 md:px-4">
-                  <img src="https://i.imgur.com/lUaT2Fs.png" referrerPolicy="no-referrer" alt="Tabela 7" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" />
+                  <img src="https://i.imgur.com/lUaT2Fs.png" referrerPolicy="no-referrer" alt="Tabela 7" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" loading="lazy" decoding="async" />
                 </div>
                 <div className="w-[90vw] sm:w-[50vw] md:w-[33vw] lg:w-[25vw] flex-shrink-0 px-2 md:px-4">
-                  <img src="https://i.imgur.com/CASZ5cT.png" referrerPolicy="no-referrer" alt="Tabela 8" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" />
+                  <img src="https://i.imgur.com/CASZ5cT.png" referrerPolicy="no-referrer" alt="Tabela 8" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" loading="lazy" decoding="async" />
                 </div>
 
                 {/* GRUPO 2 Duplicado */}
                 <div className="w-[90vw] sm:w-[50vw] md:w-[33vw] lg:w-[25vw] flex-shrink-0 px-2 md:px-4">
-                  <img src="https://i.imgur.com/qj0Rzi7.png" referrerPolicy="no-referrer" alt="Tabela 5" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" />
+                  <img src="https://i.imgur.com/qj0Rzi7.png" referrerPolicy="no-referrer" alt="Tabela 5" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" loading="lazy" decoding="async" />
                 </div>
                 <div className="w-[90vw] sm:w-[50vw] md:w-[33vw] lg:w-[25vw] flex-shrink-0 px-2 md:px-4">
-                  <img src="https://i.imgur.com/gkYnYP8.png" referrerPolicy="no-referrer" alt="Tabela 6" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" />
+                  <img src="https://i.imgur.com/gkYnYP8.png" referrerPolicy="no-referrer" alt="Tabela 6" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" loading="lazy" decoding="async" />
                 </div>
                 <div className="w-[90vw] sm:w-[50vw] md:w-[33vw] lg:w-[25vw] flex-shrink-0 px-2 md:px-4">
-                  <img src="https://i.imgur.com/lUaT2Fs.png" referrerPolicy="no-referrer" alt="Tabela 7" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" />
+                  <img src="https://i.imgur.com/lUaT2Fs.png" referrerPolicy="no-referrer" alt="Tabela 7" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" loading="lazy" decoding="async" />
                 </div>
                 <div className="w-[90vw] sm:w-[50vw] md:w-[33vw] lg:w-[25vw] flex-shrink-0 px-2 md:px-4">
-                  <img src="https://i.imgur.com/CASZ5cT.png" referrerPolicy="no-referrer" alt="Tabela 8" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" />
+                  <img src="https://i.imgur.com/CASZ5cT.png" referrerPolicy="no-referrer" alt="Tabela 8" className="w-full h-auto rounded-xl drop-shadow-xl border border-gray-200 bg-white" loading="lazy" decoding="async" />
                 </div>
               </div>
             </div>
@@ -269,13 +274,13 @@ export default function App() {
             <h3 className="text-xs md:text-sm font-black tracking-widest text-slate-700 uppercase mb-5">COMPONENTES PARA LINHAS:</h3>
             <div className="flex flex-wrap justify-center items-center gap-6 sm:gap-10 max-w-4xl mx-auto px-4">
               <div className="flex items-center justify-center p-2 hover:scale-105 transition-transform duration-300">
-                <img src="https://i.imgur.com/pNp0dUe.png" referrerPolicy="no-referrer" alt="Xbox" className="h-10 xs:h-12 sm:h-14 md:h-16 w-auto object-contain select-none" />
+                <img src="https://i.imgur.com/pNp0dUe.png" referrerPolicy="no-referrer" alt="Xbox" className="h-10 xs:h-12 sm:h-14 md:h-16 w-auto object-contain select-none" loading="lazy" decoding="async" />
               </div>
               <div className="flex items-center justify-center p-2 hover:scale-105 transition-transform duration-300">
-                <img src="https://i.imgur.com/FCuwMnV.png" referrerPolicy="no-referrer" alt="PlayStation" className="h-10 xs:h-12 sm:h-14 md:h-16 w-auto object-contain select-none" />
+                <img src="https://i.imgur.com/FCuwMnV.png" referrerPolicy="no-referrer" alt="PlayStation" className="h-10 xs:h-12 sm:h-14 md:h-16 w-auto object-contain select-none" loading="lazy" decoding="async" />
               </div>
               <div className="flex items-center justify-center p-2 hover:scale-105 transition-transform duration-300">
-                <img src="https://i.imgur.com/SKYwbgd.png" referrerPolicy="no-referrer" alt="Nintendo" className="h-9 xs:h-11 sm:h-13 md:h-15 w-auto object-contain select-none" />
+                <img src="https://i.imgur.com/SKYwbgd.png" referrerPolicy="no-referrer" alt="Nintendo" className="h-9 xs:h-11 sm:h-13 md:h-15 w-auto object-contain select-none" loading="lazy" decoding="async" />
               </div>
             </div>
           </div>
@@ -574,6 +579,8 @@ export default function App() {
               referrerPolicy="no-referrer" 
               alt="Mockup do Produto Principal" 
               className="w-full h-auto drop-shadow-2xl select-none"
+              loading="lazy"
+              decoding="async"
             />
           </div>
 
@@ -618,20 +625,20 @@ export default function App() {
             {/* BONUS 1 */}
             <div className="bg-white border border-blue-100/80 shadow-md rounded-3xl p-4.5 xs:p-5 md:p-8 flex flex-col md:flex-row items-center gap-5 md:gap-8 w-full max-w-3xl transition-all duration-300 hover:shadow-lg">
               <div className="w-full md:w-56 flex-shrink-0 flex items-center justify-center">
-                <img src="https://i.imgur.com/Vccn9hr.png" referrerPolicy="no-referrer" alt="Bônus 1" className="w-44 xs:w-48 md:w-full h-auto drop-shadow-md select-none animate-bounce-subtle" />
+                <img src="https://i.imgur.com/Vccn9hr.png" referrerPolicy="no-referrer" alt="Bônus 1" className="w-44 xs:w-48 md:w-full h-auto drop-shadow-md select-none animate-bounce-subtle" loading="lazy" decoding="async" />
               </div>
               <div className="flex-1 text-center md:text-left">
                 <h3 className="text-base xs:text-lg md:text-xl font-black text-blue-700 mb-2 md:mb-3">
                   🎁 BÔNUS #1 — Checklist de Diagnóstico Rápido
                 </h3>
                 <p className="text-xs xs:text-sm md:text-base text-slate-600 leading-relaxed font-semibold">
-                  Um passo a passo simples para ajudar você a verificar componentes antes da substituição.
+                  Um passo a passo simples para ajudar você a verificar components antes da substituição.
                 </p>
                 <div className="mt-4 flex flex-col sm:flex-row items-center justify-center sm:justify-start gap-3 md:gap-4">
                   <div className="bg-blue-50 text-slate-700 text-xs xs:text-sm font-bold py-1.5 px-4 rounded-md border border-blue-100">
                     Valor: <span className="line-through text-slate-400">R$ 27,00</span> <span className="text-emerald-600 font-bold ml-1">GRÁTIS HOJE</span>
                   </div>
-                  <div className="text-red-700 text-[10px] xs:text-xs md:text-sm font-bold uppercase text-center sm:text-left bg-red-50 py-1.5 px-3 rounded-md border border-red-200 shadow-sm leading-snug">
+                  <div className="text-red-700 text-xs xs:text-sm md:text-base font-black uppercase text-center sm:text-left bg-red-50 py-1.5 px-4.5 rounded-md border border-red-200 shadow-sm leading-snug">
                     BÔNUS INCLUSO APENAS NO<br />PACOTE COMPLETO
                   </div>
                 </div>
@@ -641,7 +648,7 @@ export default function App() {
             {/* BONUS 2 */}
             <div className="bg-white border border-blue-100/80 shadow-md rounded-3xl p-4.5 xs:p-5 md:p-8 flex flex-col md:flex-row items-center gap-5 md:gap-8 w-full max-w-3xl transition-all duration-300 hover:shadow-lg">
               <div className="w-full md:w-56 flex-shrink-0 flex items-center justify-center">
-                <img src="https://i.imgur.com/75ExOin.png" referrerPolicy="no-referrer" alt="Bônus 2" className="w-44 xs:w-48 md:w-full h-auto drop-shadow-md select-none animate-bounce-subtle" />
+                <img src="https://i.imgur.com/75ExOin.png" referrerPolicy="no-referrer" alt="Bônus 2" className="w-44 xs:w-48 md:w-full h-auto drop-shadow-md select-none animate-bounce-subtle" loading="lazy" decoding="async" />
               </div>
               <div className="flex-1 text-center md:text-left">
                 <h3 className="text-base xs:text-lg md:text-xl font-black text-blue-700 mb-2 md:mb-3">
@@ -654,7 +661,7 @@ export default function App() {
                   <div className="bg-blue-50 text-slate-700 text-xs xs:text-sm font-bold py-1.5 px-4 rounded-md border border-blue-100">
                     Valor: <span className="line-through text-slate-400">R$ 37,00</span> <span className="text-emerald-600 font-bold ml-1">GRÁTIS HOJE</span>
                   </div>
-                  <div className="text-red-700 text-[10px] xs:text-xs md:text-sm font-bold uppercase text-center sm:text-left bg-red-50 py-1.5 px-3 rounded-md border border-red-200 shadow-sm leading-snug">
+                  <div className="text-red-700 text-xs xs:text-sm md:text-base font-black uppercase text-center sm:text-left bg-red-50 py-1.5 px-4.5 rounded-md border border-red-200 shadow-sm leading-snug">
                     BÔNUS INCLUSO APENAS NO<br />PACOTE COMPLETO
                   </div>
                 </div>
@@ -664,7 +671,7 @@ export default function App() {
             {/* BONUS 3 */}
             <div className="bg-white border border-blue-100/80 shadow-md rounded-3xl p-4.5 xs:p-5 md:p-8 flex flex-col md:flex-row items-center gap-5 md:gap-8 w-full max-w-3xl transition-all duration-300 hover:shadow-lg">
               <div className="w-full md:w-56 flex-shrink-0 flex items-center justify-center">
-                <img src="https://i.imgur.com/qgaRgys.png" referrerPolicy="no-referrer" alt="Bônus 3" className="w-44 xs:w-48 md:w-full h-auto drop-shadow-md select-none animate-bounce-subtle" />
+                <img src="https://i.imgur.com/qgaRgys.png" referrerPolicy="no-referrer" alt="Bônus 3" className="w-44 xs:w-48 md:w-full h-auto drop-shadow-md select-none animate-bounce-subtle" loading="lazy" decoding="async" />
               </div>
               <div className="flex-1 text-center md:text-left">
                 <h3 className="text-base xs:text-lg md:text-xl font-black text-blue-700 mb-2 md:mb-3">
@@ -677,7 +684,7 @@ export default function App() {
                   <div className="bg-blue-50 text-slate-700 text-xs xs:text-sm font-bold py-1.5 px-4 rounded-md border border-blue-100">
                     Valor: <span className="line-through text-slate-400">R$ 47,00</span> <span className="text-emerald-600 font-bold ml-1">GRÁTIS HOJE</span>
                   </div>
-                  <div className="text-red-700 text-[10px] xs:text-xs md:text-sm font-bold uppercase text-center sm:text-left bg-red-50 py-1.5 px-3 rounded-md border border-red-200 shadow-sm leading-snug">
+                  <div className="text-red-700 text-xs xs:text-sm md:text-base font-black uppercase text-center sm:text-left bg-red-50 py-1.5 px-4.5 rounded-md border border-red-200 shadow-sm leading-snug">
                     BÔNUS INCLUSO APENAS NO<br />PACOTE COMPLETO
                   </div>
                 </div>
@@ -687,7 +694,7 @@ export default function App() {
             {/* BONUS 4 */}
             <div className="bg-white border border-blue-100/80 shadow-md rounded-3xl p-4.5 xs:p-5 md:p-8 flex flex-col md:flex-row items-center gap-5 md:gap-8 w-full max-w-3xl transition-all duration-300 hover:shadow-lg">
               <div className="w-full md:w-56 flex-shrink-0 flex items-center justify-center">
-                <img src="https://i.imgur.com/PMa6EOi.png" referrerPolicy="no-referrer" alt="Bônus 4" className="w-44 xs:w-48 md:w-full h-auto drop-shadow-md select-none animate-bounce-subtle" />
+                <img src="https://i.imgur.com/PMa6EOi.png" referrerPolicy="no-referrer" alt="Bônus 4" className="w-44 xs:w-48 md:w-full h-auto drop-shadow-md select-none animate-bounce-subtle" loading="lazy" decoding="async" />
               </div>
               <div className="flex-1 text-center md:text-left">
                 <h3 className="text-base xs:text-lg md:text-xl font-black text-blue-700 mb-2 md:mb-3">
@@ -700,7 +707,7 @@ export default function App() {
                   <div className="bg-blue-50 text-slate-700 text-xs xs:text-sm font-bold py-1.5 px-4 rounded-md border border-blue-100">
                     Valor: <span className="line-through text-slate-400">R$ 19,90</span> <span className="text-emerald-600 font-bold ml-1">GRÁTIS HOJE</span>
                   </div>
-                  <div className="text-red-700 text-[10px] xs:text-xs md:text-sm font-bold uppercase text-center sm:text-left bg-red-50 py-1.5 px-3 rounded-md border border-red-200 shadow-sm leading-snug">
+                  <div className="text-red-700 text-xs xs:text-sm md:text-base font-black uppercase text-center sm:text-left bg-red-50 py-1.5 px-4.5 rounded-md border border-red-200 shadow-sm leading-snug">
                     BÔNUS INCLUSO APENAS NO<br />PACOTE COMPLETO
                   </div>
                 </div>
@@ -734,7 +741,7 @@ export default function App() {
                   PACOTE BÁSICO
                 </h3>
                 <div className="w-[220px] xs:w-[260px] sm:w-[290px] md:w-[92%] mx-auto mb-6 md:mb-10 relative z-20">
-                  <img src="https://i.imgur.com/aUz49FV.png" referrerPolicy="no-referrer" alt="Mockup Plano Básico" className="w-full h-auto drop-shadow-xl hover:scale-110 transition-transform duration-300 select-none" />
+                  <img src="https://i.imgur.com/aUz49FV.png" referrerPolicy="no-referrer" alt="Mockup Plano Básico" className="w-full h-auto drop-shadow-xl hover:scale-110 transition-transform duration-300 select-none" loading="lazy" decoding="async" />
                 </div>
                 <ul className="space-y-2.5 md:space-y-3 text-sm md:text-base text-gray-700 mb-6 md:mb-8 relative z-10 text-left font-semibold">
                   <li className="flex items-start gap-2"><span>📘</span> <span>Tabela Mestre de Equivalência para Consoles</span></li>
@@ -775,7 +782,7 @@ export default function App() {
                   PLANO COMPLETO
                 </h3>
                 <div className="w-[220px] xs:w-[260px] sm:w-[290px] md:w-[92%] mx-auto mb-5 md:mb-7 relative z-20">
-                  <img src="https://i.imgur.com/9eevWtv.png" referrerPolicy="no-referrer" alt="Mockup Plano Completo" className="w-full h-auto drop-shadow-xl hover:scale-110 transition-transform duration-300 select-none" />
+                  <img src="https://i.imgur.com/9eevWtv.png" referrerPolicy="no-referrer" alt="Mockup Plano Completo" className="w-full h-auto drop-shadow-xl hover:scale-110 transition-transform duration-300 select-none" loading="lazy" decoding="async" />
                 </div>
                 <div className="flex justify-center mb-6 md:mb-8 relative z-10 select-none">
                   <span className="bg-green-100 text-green-600 font-bold px-4 py-1.5 rounded-full text-xs md:text-sm text-center border border-green-200">
@@ -837,7 +844,7 @@ export default function App() {
           <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-16 text-left max-w-3xl mx-auto px-4">
             {/* LADO ESQUERDO: SELO DE GARANTIA EM IMAGEM */}
             <div className="flex-shrink-0 text-center">
-              <img src="https://i.imgur.com/yj3AdDB.png" referrerPolicy="no-referrer" alt="Garantia" className="w-32 h-32 xs:w-40 xs:h-40 sm:w-44 sm:h-44 md:w-56 md:h-56 mx-auto object-contain select-none" />
+              <img src="https://i.imgur.com/yj3AdDB.png" referrerPolicy="no-referrer" alt="Garantia" className="w-32 h-32 xs:w-40 xs:h-40 sm:w-44 sm:h-44 md:w-56 md:h-56 mx-auto object-contain select-none" loading="lazy" decoding="async" />
             </div>
 
             {/* LADO DIREITO: TEXTO DA GARANTIA */}
