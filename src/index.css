@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+body, h1, h2, h3, h4, h5, h6, p, span, div, li, a, button {
+  font-family: 'Poppins', sans-serif !important;
+}
+
+body {
+  background-color: #1e3a8a;
+  color: #ffffff;
+}
+
+.text-primary { color: #2563eb; }
+.bg-primary { background-color: #2563eb; }
+
+/* Botão CTA Verde Limão Focado em Altíssima Conversão */
+.cta-btn {
+  background-color: #a3e635 !important;
+  color: #0f172a !important;
+  box-shadow: 0 4px 15px rgba(163, 230, 53, 0.45) !important;
+  transition: all 0.3s ease !important;
+  border-radius: 9999px !important;
+  border: none !important;
+}
+.cta-btn:hover { 
+  background-color: #bef264 !important; 
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 20px rgba(163, 230, 53, 0.6) !important;
+  color: #0f172a !important;
+}
+
+.featured-card {
+  border: 2px solid #2563eb;
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.15);
+}
+
+/* Esconder scrollbar no carrossel */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+@keyframes infiniteScroll {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+.animate-infinite-scroll {
+  display: flex;
+  width: max-content;
+  animation: infiniteScroll 35s linear infinite;
+  will-change: transform;
+}

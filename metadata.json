@@ -1,0 +1,6 @@
+{
+  "name": "Replicador de Páginas de Vendas",
+  "description": "Uma plataforma de alta conversão pronta para replicar qualquer página de vendas com design premium e interativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
