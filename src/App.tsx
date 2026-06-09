@@ -142,8 +142,8 @@ export default function App() {
           </div>
           
           {/* HEADLINE */}
-          <h1 className="text-2xl xs:text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight mb-5 md:mb-6 max-w-4xl mx-auto px-1 font-display">
-            Acesse a tabela com + de 250 componentes de consoles organizados pela equivalência correta!
+          <h1 className="text-2xl xs:text-3xl sm:text-4xl md:text-5xl font-black text-white leading-tight mb-5 md:mb-6 max-w-4xl mx-auto px-1 font-display tracking-tight">
+            Acesse a tabela com <span className="text-[#a3e635] drop-shadow-[0_2px_10px_rgba(163,230,53,0.2)]">+ de 250 componentes</span> de consoles organizados pela <span className="text-[#38bdf8] border-b-4 border-[#38bdf8] pb-1">equivalência correta!</span>
           </h1>
           
           {/* MOCKUP PRODUTO PRINCIPAL */}
