@@ -1,0 +1,1 @@
+# pv-equivalencia-SMD-s
